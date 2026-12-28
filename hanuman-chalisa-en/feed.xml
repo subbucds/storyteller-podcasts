@@ -1,0 +1,889 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Hanuman Chalisa: Storyteller Edition (English)</title>
+    <itunes:subtitle>Verse-by-Verse Chanting, Stories, Ramayana Flashbacks, Science &amp; Daily Superpowers</itunes:subtitle>
+    <link>https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/</link>
+    <atom:link href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/feed.xml" rel="self" type="application/rss+xml" />
+    <language>en</language>
+    <copyright>Copyright 2026 Subbu Kandikattu. All rights reserved.</copyright>
+    <itunes:author>Subbu Kandikattu</itunes:author>
+    <description>Experience Goswami Tulsidas's immortal 43-verse Hanuman Chalisa like never before in this warm, witty, family-friendly Storyteller Edition audiobook by Subbu Kandikattu. Every Doha and Chaupai is chanted in authentic North-Indian Awadhi cadence, followed by its clear literary meaning, lively dinner-table storytelling, curious Q&amp;A banter, epic Ramayana &amp; Puranic flashbacks, modern neuroscience &amp; astronomy connections, and practical daily superpowers.</description>
+    <itunes:summary>Experience Goswami Tulsidas's immortal 43-verse Hanuman Chalisa like never before in this warm, witty, family-friendly Storyteller Edition audiobook by Subbu Kandikattu. Every Doha and Chaupai is chanted in authentic North-Indian Awadhi cadence, followed by its clear literary meaning, lively dinner-table storytelling, curious Q&amp;A banter, epic Ramayana &amp; Puranic flashbacks, modern neuroscience &amp; astronomy connections, and practical daily superpowers.</itunes:summary>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <podcast:locked>no</podcast:locked>
+    <lastBuildDate>Mon, 28 Dec 2026 06:38:55 GMT</lastBuildDate>
+    <itunes:owner>
+      <itunes:name>Subbu Kandikattu</itunes:name>
+      <itunes:email>suspotify01@gigs.iamsubbu.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    <image>
+      <url>https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg</url>
+      <title>Hanuman Chalisa: Storyteller Edition (English)</title>
+      <link>https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/</link>
+    </image>
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Hinduism" />
+    </itunes:category>
+    <item>
+      <title>Sacred Invocation &amp; Dedication</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — FRONT MATTER: Sacred Invocation &amp; Dedication (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — FRONT MATTER: Sacred Invocation &amp; Dedication (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-001</guid>
+      <pubDate>Sun, 27 Dec 2026 08:01:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/98fef1ac257e__001_INVOCATION_DEDICATION_Sacred_Invocation_and_Dedication.mp3" length="1421025" type="audio/mpeg" />
+      <itunes:duration>66</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Foreword</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — FRONT MATTER: Foreword (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — FRONT MATTER: Foreword (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-002</guid>
+      <pubDate>Sun, 27 Dec 2026 08:02:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/a7452eccf2f4__002_FOREWORD_Foreword.mp3" length="5117308" type="audio/mpeg" />
+      <itunes:duration>251</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Preface</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — FRONT MATTER: Preface (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — FRONT MATTER: Preface (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-003</guid>
+      <pubDate>Sun, 27 Dec 2026 08:03:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/c3acbcd43b98__003_PREFACE_Preface_Why_Hanuman_Is_the_Original_Superman.mp3" length="11350287" type="audio/mpeg" />
+      <itunes:duration>562</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Acknowledgments</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — FRONT MATTER: Acknowledgments (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — FRONT MATTER: Acknowledgments (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-004</guid>
+      <pubDate>Sun, 27 Dec 2026 08:04:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/9df5f8010007__004_ACKNOWLEDGMENTS_Acknowledgments.mp3" length="3047823" type="audio/mpeg" />
+      <itunes:duration>147</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Introduction Part 1: Life of Goswami Tulsidas</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — INTRODUCTION: Introduction Part 1: Life of Goswami Tulsidas (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — INTRODUCTION: Introduction Part 1: Life of Goswami Tulsidas (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-005</guid>
+      <pubDate>Sun, 27 Dec 2026 08:05:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/342f74daa766__005_INTRODUCTION_PART_1_The_Complete_Life_Story_of_Goswami_Tulsi.mp3" length="25556808" type="audio/mpeg" />
+      <itunes:duration>1271</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Introduction Part 2: Mughal Dungeon &amp; Timeline Audit</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — INTRODUCTION: Introduction Part 2: Mughal Dungeon &amp; Timeline Audit (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — INTRODUCTION: Introduction Part 2: Mughal Dungeon &amp; Timeline Audit (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-006</guid>
+      <pubDate>Sun, 27 Dec 2026 08:06:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/6599294791e9__006_INTRODUCTION_PART_2_The_Mughal_Dungeon_Monkey_Army_Historica.mp3" length="12023034" type="audio/mpeg" />
+      <itunes:duration>595</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Opening Doha 1 - Polishing the Mind's Mirror (With Sacred Dust!)</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Opening Doha 1 - Polishing the Mind's Mirror (With Sacred Dust!) (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Opening Doha 1 - Polishing the Mind's Mirror (With Sacred Dust!) (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-007</guid>
+      <pubDate>Sun, 27 Dec 2026 08:07:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/178b97a01a59__007_OPENING_DOHA_1_Polishing_the_Mind_s_Mirror_With_Sacred_Dust.mp3" length="7667424" type="audio/mpeg" />
+      <itunes:duration>378</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Opening Doha 2 - The "Humble Pie" Admission</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Opening Doha 2 - The "Humble Pie" Admission (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Opening Doha 2 - The "Humble Pie" Admission (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-008</guid>
+      <pubDate>Sun, 27 Dec 2026 08:08:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/4b091a623945__008_OPENING_DOHA_2_The_Humble_Pie_Admission.mp3" length="6062460" type="audio/mpeg" />
+      <itunes:duration>298</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 1 - The Cosmic Ocean of Brilliance</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Chaupai 1 - The Cosmic Ocean of Brilliance (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Chaupai 1 - The Cosmic Ocean of Brilliance (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-009</guid>
+      <pubDate>Sun, 27 Dec 2026 08:09:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/71fe4458753f__009_CHAUPAI_1_The_Cosmic_Ocean_of_Brilliance.mp3" length="7303297" type="audio/mpeg" />
+      <itunes:duration>360</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 2 - The Undefeated Cosmic Ambassador</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Chaupai 2 - The Undefeated Cosmic Ambassador (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Chaupai 2 - The Undefeated Cosmic Ambassador (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-010</guid>
+      <pubDate>Sun, 27 Dec 2026 08:10:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/6a3efe98b7c0__010_CHAUPAI_2_The_Undefeated_Cosmic_Ambassador.mp3" length="5431928" type="audio/mpeg" />
+      <itunes:duration>266</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 3 - The Diamond-Bodied Bouncer of Bad Thoughts</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Chaupai 3 - The Diamond-Bodied Bouncer of Bad Thoughts (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Chaupai 3 - The Diamond-Bodied Bouncer of Bad Thoughts (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-011</guid>
+      <pubDate>Sun, 27 Dec 2026 08:11:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/554ec2df4803__011_CHAUPAI_3_The_Diamond_Bodied_Bouncer_of_Bad_Thoughts.mp3" length="9413918" type="audio/mpeg" />
+      <itunes:duration>465</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 4 - Dressed to Impress (In 24-Karat Gold &amp; Legendary Curls!)</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Chaupai 4 - Dressed to Impress (In 24-Karat Gold &amp; Legendary Curls!) (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Chaupai 4 - Dressed to Impress (In 24-Karat Gold &amp; Legendary Curls!) (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-012</guid>
+      <pubDate>Sun, 27 Dec 2026 08:12:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/f06c9a884946__012_CHAUPAI_4_Dressed_to_Impress_In_24_Karat_Gold_Legendary_Curl.mp3" length="8319569" type="audio/mpeg" />
+      <itunes:duration>410</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 5 - The Ultimate Power Combo: Thunder-Mace + Student's Thread!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Chaupai 5 - The Ultimate Power Combo: Thunder-Mace + Student's Thread! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 1: POLISHING THE MIND &amp; MEETING THE HERO: Chaupai 5 - The Ultimate Power Combo: Thunder-Mace + Student's Thread! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-013</guid>
+      <pubDate>Sun, 27 Dec 2026 08:13:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/2a2ab485d2d6__013_CHAUPAI_5_The_Ultimate_Power_Combo_Thunder_Mace_Student_s_Th.mp3" length="6181845" type="audio/mpeg" />
+      <itunes:duration>303</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 6 - Three Glorious Fathers &amp; The World's Biggest Smile</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 2: COSMIC LINEAGE, LOVE FOR RAMA'S STORY &amp; SIZE-SHIFTING WONDERS: Chaupai 6 - Three Glorious Fathers &amp; The World's Biggest Smile (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 2: COSMIC LINEAGE, LOVE FOR RAMA'S STORY &amp; SIZE-SHIFTING WONDERS: Chaupai 6 - Three Glorious Fathers &amp; The World's Biggest Smile (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-014</guid>
+      <pubDate>Sun, 27 Dec 2026 08:14:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/6d0ce79aad87__014_CHAUPAI_6_Three_Glorious_Fathers_The_World_s_Biggest_Smile.mp3" length="7238392" type="audio/mpeg" />
+      <itunes:duration>356</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 7 - The Cleverest Listener in the Cosmos</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 2: COSMIC LINEAGE, LOVE FOR RAMA'S STORY &amp; SIZE-SHIFTING WONDERS: Chaupai 7 - The Cleverest Listener in the Cosmos (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 2: COSMIC LINEAGE, LOVE FOR RAMA'S STORY &amp; SIZE-SHIFTING WONDERS: Chaupai 7 - The Cleverest Listener in the Cosmos (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-015</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/89afd895be74__015_CHAUPAI_7_The_Cleverest_Listener_in_the_Cosmos.mp3" length="7027283" type="audio/mpeg" />
+      <itunes:duration>346</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 8 - Where Does Sri Rama Live? (Check the Chest X-Ray!)</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 2: COSMIC LINEAGE, LOVE FOR RAMA'S STORY &amp; SIZE-SHIFTING WONDERS: Chaupai 8 - Where Does Sri Rama Live? (Check the Chest X-Ray!) (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 2: COSMIC LINEAGE, LOVE FOR RAMA'S STORY &amp; SIZE-SHIFTING WONDERS: Chaupai 8 - Where Does Sri Rama Live? (Check the Chest X-Ray!) (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-016</guid>
+      <pubDate>Sun, 27 Dec 2026 08:16:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/88e5d5358da2__016_CHAUPAI_8_Where_Does_Sri_Rama_Live_Check_the_Chest_X_Ray.mp3" length="6912729" type="audio/mpeg" />
+      <itunes:duration>340</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 9 - Micro-Mode for Humility, Mega-Mode for Action!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 2: COSMIC LINEAGE, LOVE FOR RAMA'S STORY &amp; SIZE-SHIFTING WONDERS: Chaupai 9 - Micro-Mode for Humility, Mega-Mode for Action! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 2: COSMIC LINEAGE, LOVE FOR RAMA'S STORY &amp; SIZE-SHIFTING WONDERS: Chaupai 9 - Micro-Mode for Humility, Mega-Mode for Action! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-017</guid>
+      <pubDate>Sun, 27 Dec 2026 08:17:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/d3ea0373d6ae__017_CHAUPAI_9_Micro_Mode_for_Humility_Mega_Mode_for_Action.mp3" length="7812651" type="audio/mpeg" />
+      <itunes:duration>385</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 10 - Heavy-Duty Pest Control for Cosmic Bullies</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 2: COSMIC LINEAGE, LOVE FOR RAMA'S STORY &amp; SIZE-SHIFTING WONDERS: Chaupai 10 - Heavy-Duty Pest Control for Cosmic Bullies (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 2: COSMIC LINEAGE, LOVE FOR RAMA'S STORY &amp; SIZE-SHIFTING WONDERS: Chaupai 10 - Heavy-Duty Pest Control for Cosmic Bullies (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-018</guid>
+      <pubDate>Sun, 27 Dec 2026 08:18:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/185460d4b67e__018_CHAUPAI_10_Heavy_Duty_Pest_Control_for_Cosmic_Bullies.mp3" length="6012080" type="audio/mpeg" />
+      <itunes:duration>295</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 11 - Why Pick One Herb When You Can Deliver the Whole Mountain?!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 3: THE FLYING MOUNTAIN PHARMACY, RAMA'S BEAR HUG &amp; COSMIC PRAISE: Chaupai 11 - Why Pick One Herb When You Can Deliver the Whole Mountain?! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 3: THE FLYING MOUNTAIN PHARMACY, RAMA'S BEAR HUG &amp; COSMIC PRAISE: Chaupai 11 - Why Pick One Herb When You Can Deliver the Whole Mountain?! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-019</guid>
+      <pubDate>Sun, 27 Dec 2026 08:19:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/430541fb1d6b__019_CHAUPAI_11_Why_Pick_One_Herb_When_You_Can_Deliver_the_Whole.mp3" length="11034993" type="audio/mpeg" />
+      <itunes:duration>546</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 12 - Promoted from Messenger to Blood Brother!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 3: THE FLYING MOUNTAIN PHARMACY, RAMA'S BEAR HUG &amp; COSMIC PRAISE: Chaupai 12 - Promoted from Messenger to Blood Brother! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 3: THE FLYING MOUNTAIN PHARMACY, RAMA'S BEAR HUG &amp; COSMIC PRAISE: Chaupai 12 - Promoted from Messenger to Blood Brother! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-020</guid>
+      <pubDate>Sun, 27 Dec 2026 08:20:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/051b281da0be__020_CHAUPAI_12_Promoted_from_Messenger_to_Blood_Brother.mp3" length="5884824" type="audio/mpeg" />
+      <itunes:duration>289</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 13 - Even a Thousand Mouths Aren't Enough!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 3: THE FLYING MOUNTAIN PHARMACY, RAMA'S BEAR HUG &amp; COSMIC PRAISE: Chaupai 13 - Even a Thousand Mouths Aren't Enough! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 3: THE FLYING MOUNTAIN PHARMACY, RAMA'S BEAR HUG &amp; COSMIC PRAISE: Chaupai 13 - Even a Thousand Mouths Aren't Enough! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-021</guid>
+      <pubDate>Sun, 27 Dec 2026 08:21:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/f0a2780a18fb__021_CHAUPAI_13_Even_a_Thousand_Mouths_Aren_t_Enough.mp3" length="6875587" type="audio/mpeg" />
+      <itunes:duration>338</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 14 - The All-Star Celestial Fan Club (Part 1)</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 3: THE FLYING MOUNTAIN PHARMACY, RAMA'S BEAR HUG &amp; COSMIC PRAISE: Chaupai 14 - The All-Star Celestial Fan Club (Part 1) (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 3: THE FLYING MOUNTAIN PHARMACY, RAMA'S BEAR HUG &amp; COSMIC PRAISE: Chaupai 14 - The All-Star Celestial Fan Club (Part 1) (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-022</guid>
+      <pubDate>Sun, 27 Dec 2026 08:22:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/f22595abb7bf__022_CHAUPAI_14_The_All_Star_Celestial_Fan_Club_Part_1.mp3" length="6168665" type="audio/mpeg" />
+      <itunes:duration>303</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 15 - "...And Even THEY Run Out of Adjectives!"</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 3: THE FLYING MOUNTAIN PHARMACY, RAMA'S BEAR HUG &amp; COSMIC PRAISE: Chaupai 15 - "...And Even THEY Run Out of Adjectives!" (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 3: THE FLYING MOUNTAIN PHARMACY, RAMA'S BEAR HUG &amp; COSMIC PRAISE: Chaupai 15 - "...And Even THEY Run Out of Adjectives!" (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-023</guid>
+      <pubDate>Sun, 27 Dec 2026 08:23:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/09455ae993f8__023_CHAUPAI_15_And_Even_THEY_Run_Out_of_Adjectives.mp3" length="7822186" type="audio/mpeg" />
+      <itunes:duration>385</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 16 - The Ultimate Matchmaker Who Crowned a Fugitive King</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 4: KINGMAKER OF MONKEYS &amp; DEMONS, EATING THE SUN &amp; LEAPING THE OCEAN: Chaupai 16 - The Ultimate Matchmaker Who Crowned a Fugitive King (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 4: KINGMAKER OF MONKEYS &amp; DEMONS, EATING THE SUN &amp; LEAPING THE OCEAN: Chaupai 16 - The Ultimate Matchmaker Who Crowned a Fugitive King (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-024</guid>
+      <pubDate>Sun, 27 Dec 2026 08:24:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/b2855d587569__024_CHAUPAI_16_The_Ultimate_Matchmaker_Who_Crowned_a_Fugitive_Ki.mp3" length="6442689" type="audio/mpeg" />
+      <itunes:duration>316</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 17 - When Even Ravana's Brother Took Hanuman's Advice!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 4: KINGMAKER OF MONKEYS &amp; DEMONS, EATING THE SUN &amp; LEAPING THE OCEAN: Chaupai 17 - When Even Ravana's Brother Took Hanuman's Advice! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 4: KINGMAKER OF MONKEYS &amp; DEMONS, EATING THE SUN &amp; LEAPING THE OCEAN: Chaupai 17 - When Even Ravana's Brother Took Hanuman's Advice! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-025</guid>
+      <pubDate>Sun, 27 Dec 2026 08:25:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/46838bd48194__025_CHAUPAI_17_When_Even_Ravana_s_Brother_Took_Hanuman_s_Advice.mp3" length="5331320" type="audio/mpeg" />
+      <itunes:duration>261</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 18 - The 96-Million-Mile Mango! (Ancient Astronomical Bullseye!)</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 4: KINGMAKER OF MONKEYS &amp; DEMONS, EATING THE SUN &amp; LEAPING THE OCEAN: Chaupai 18 - The 96-Million-Mile Mango! (Ancient Astronomical Bullseye!) (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 4: KINGMAKER OF MONKEYS &amp; DEMONS, EATING THE SUN &amp; LEAPING THE OCEAN: Chaupai 18 - The 96-Million-Mile Mango! (Ancient Astronomical Bullseye!) (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-026</guid>
+      <pubDate>Sun, 27 Dec 2026 08:26:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/c04a82d83a4c__026_CHAUPAI_18_The_96_Million_Mile_Mango_Ancient_Astronomical_Bu.mp3" length="8126387" type="audio/mpeg" />
+      <itunes:duration>400</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 19 - One Royal Ring &amp; A Single Effortless Bound Across the Sea!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 4: KINGMAKER OF MONKEYS &amp; DEMONS, EATING THE SUN &amp; LEAPING THE OCEAN: Chaupai 19 - One Royal Ring &amp; A Single Effortless Bound Across the Sea! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 4: KINGMAKER OF MONKEYS &amp; DEMONS, EATING THE SUN &amp; LEAPING THE OCEAN: Chaupai 19 - One Royal Ring &amp; A Single Effortless Bound Across the Sea! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-027</guid>
+      <pubDate>Sun, 27 Dec 2026 08:27:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/ce8aa771bc35__027_CHAUPAI_19_One_Royal_Ring_A_Single_Effortless_Bound_Across_t.mp3" length="6877340" type="audio/mpeg" />
+      <itunes:duration>338</itunes:duration>
+      <itunes:episode>27</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 20 - Turning Every "Impossible" into a Cakewalk!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 4: KINGMAKER OF MONKEYS &amp; DEMONS, EATING THE SUN &amp; LEAPING THE OCEAN: Chaupai 20 - Turning Every "Impossible" into a Cakewalk! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 4: KINGMAKER OF MONKEYS &amp; DEMONS, EATING THE SUN &amp; LEAPING THE OCEAN: Chaupai 20 - Turning Every "Impossible" into a Cakewalk! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-028</guid>
+      <pubDate>Sun, 27 Dec 2026 08:28:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/c01f6a900b5e__028_CHAUPAI_20_Turning_Every_Impossible_into_a_Cakewalk.mp3" length="13284846" type="audio/mpeg" />
+      <itunes:duration>658</itunes:duration>
+      <itunes:episode>28</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 21 - VIP Security Chief at Lord Rama's Front Door!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 5: GATEKEEPER OF SRI RAMA, FEARLESS PROTECTION &amp; HEALING POWER: Chaupai 21 - VIP Security Chief at Lord Rama's Front Door! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 5: GATEKEEPER OF SRI RAMA, FEARLESS PROTECTION &amp; HEALING POWER: Chaupai 21 - VIP Security Chief at Lord Rama's Front Door! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-029</guid>
+      <pubDate>Sun, 27 Dec 2026 08:29:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/53eab31708f3__029_CHAUPAI_21_VIP_Security_Chief_at_Lord_Rama_s_Front_Door.mp3" length="6217739" type="audio/mpeg" />
+      <itunes:duration>305</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 22 - Zero Fear When the Cosmic Bodyguard Has Your Back!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 5: GATEKEEPER OF SRI RAMA, FEARLESS PROTECTION &amp; HEALING POWER: Chaupai 22 - Zero Fear When the Cosmic Bodyguard Has Your Back! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 5: GATEKEEPER OF SRI RAMA, FEARLESS PROTECTION &amp; HEALING POWER: Chaupai 22 - Zero Fear When the Cosmic Bodyguard Has Your Back! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-030</guid>
+      <pubDate>Sun, 27 Dec 2026 08:30:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/c679ed44eb20__030_CHAUPAI_22_Zero_Fear_When_the_Cosmic_Bodyguard_Has_Your_Back.mp3" length="5756091" type="audio/mpeg" />
+      <itunes:duration>282</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 23 - Only YOU Can Hold Your Own Voltage!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 5: GATEKEEPER OF SRI RAMA, FEARLESS PROTECTION &amp; HEALING POWER: Chaupai 23 - Only YOU Can Hold Your Own Voltage! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 5: GATEKEEPER OF SRI RAMA, FEARLESS PROTECTION &amp; HEALING POWER: Chaupai 23 - Only YOU Can Hold Your Own Voltage! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-031</guid>
+      <pubDate>Sun, 27 Dec 2026 08:31:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/60a7a4c20d03__031_CHAUPAI_23_Only_YOU_Can_Hold_Your_Own_Voltage.mp3" length="5461336" type="audio/mpeg" />
+      <itunes:duration>267</itunes:duration>
+      <itunes:episode>31</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 24 - The Ultimate Ghost-Buster Verse!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 5: GATEKEEPER OF SRI RAMA, FEARLESS PROTECTION &amp; HEALING POWER: Chaupai 24 - The Ultimate Ghost-Buster Verse! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 5: GATEKEEPER OF SRI RAMA, FEARLESS PROTECTION &amp; HEALING POWER: Chaupai 24 - The Ultimate Ghost-Buster Verse! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-032</guid>
+      <pubDate>Sun, 27 Dec 2026 08:32:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/9f97a019a035__032_CHAUPAI_24_The_Ultimate_Ghost_Buster_Verse.mp3" length="6322064" type="audio/mpeg" />
+      <itunes:duration>310</itunes:duration>
+      <itunes:episode>32</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 25 - The Ancient Prescription for Health &amp; Pain Relief</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 5: GATEKEEPER OF SRI RAMA, FEARLESS PROTECTION &amp; HEALING POWER: Chaupai 25 - The Ancient Prescription for Health &amp; Pain Relief (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 5: GATEKEEPER OF SRI RAMA, FEARLESS PROTECTION &amp; HEALING POWER: Chaupai 25 - The Ancient Prescription for Health &amp; Pain Relief (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-033</guid>
+      <pubDate>Sun, 27 Dec 2026 08:33:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/8ec5b35b3fb9__033_CHAUPAI_25_The_Ancient_Prescription_for_Health_Pain_Relief.mp3" length="5458610" type="audio/mpeg" />
+      <itunes:duration>267</itunes:duration>
+      <itunes:episode>33</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 26 - The Three-Wire Alignment Secret (Mana, Krama, Bachana)!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 6: RESCUE FROM TROUBLE, GLORY ACROSS FOUR AGES &amp; RAMA'S FAVORITE DARLING: Chaupai 26 - The Three-Wire Alignment Secret (Mana, Krama, Bachana)! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 6: RESCUE FROM TROUBLE, GLORY ACROSS FOUR AGES &amp; RAMA'S FAVORITE DARLING: Chaupai 26 - The Three-Wire Alignment Secret (Mana, Krama, Bachana)! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-034</guid>
+      <pubDate>Sun, 27 Dec 2026 08:34:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/86c0631e177a__034_CHAUPAI_26_The_Three_Wire_Alignment_Secret_Mana_Krama_Bachan.mp3" length="9881071" type="audio/mpeg" />
+      <itunes:duration>488</itunes:duration>
+      <itunes:episode>34</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 27 - Even the Ascetic King Relied on His Chief Operations Officer!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 6: RESCUE FROM TROUBLE, GLORY ACROSS FOUR AGES &amp; RAMA'S FAVORITE DARLING: Chaupai 27 - Even the Ascetic King Relied on His Chief Operations Officer! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 6: RESCUE FROM TROUBLE, GLORY ACROSS FOUR AGES &amp; RAMA'S FAVORITE DARLING: Chaupai 27 - Even the Ascetic King Relied on His Chief Operations Officer! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-035</guid>
+      <pubDate>Sun, 27 Dec 2026 08:35:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/19e8b9c309dc__035_CHAUPAI_27_Even_the_Ascetic_King_Relied_on_His_Chief_Operati.mp3" length="5849492" type="audio/mpeg" />
+      <itunes:duration>287</itunes:duration>
+      <itunes:episode>35</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 28 - Bring Your Wish List - Get an Unlimited Upgrade!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 6: RESCUE FROM TROUBLE, GLORY ACROSS FOUR AGES &amp; RAMA'S FAVORITE DARLING: Chaupai 28 - Bring Your Wish List - Get an Unlimited Upgrade! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 6: RESCUE FROM TROUBLE, GLORY ACROSS FOUR AGES &amp; RAMA'S FAVORITE DARLING: Chaupai 28 - Bring Your Wish List - Get an Unlimited Upgrade! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-036</guid>
+      <pubDate>Sun, 27 Dec 2026 08:36:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/14fd702933cc__036_CHAUPAI_28_Bring_Your_Wish_List_Get_an_Unlimited_Upgrade.mp3" length="5291715" type="audio/mpeg" />
+      <itunes:duration>259</itunes:duration>
+      <itunes:episode>36</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 29 - Superstar Across All Four Cosmic Ages!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 6: RESCUE FROM TROUBLE, GLORY ACROSS FOUR AGES &amp; RAMA'S FAVORITE DARLING: Chaupai 29 - Superstar Across All Four Cosmic Ages! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 6: RESCUE FROM TROUBLE, GLORY ACROSS FOUR AGES &amp; RAMA'S FAVORITE DARLING: Chaupai 29 - Superstar Across All Four Cosmic Ages! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-037</guid>
+      <pubDate>Sun, 27 Dec 2026 08:37:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/8c8dd0ee1293__037_CHAUPAI_29_Superstar_Across_All_Four_Cosmic_Ages.mp3" length="6454528" type="audio/mpeg" />
+      <itunes:duration>317</itunes:duration>
+      <itunes:episode>37</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 30 - Gentle Bodyguard to Saints, Nightmare to Bullies, &amp; Sri Rama's Darling!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 6: RESCUE FROM TROUBLE, GLORY ACROSS FOUR AGES &amp; RAMA'S FAVORITE DARLING: Chaupai 30 - Gentle Bodyguard to Saints, Nightmare to Bullies, &amp; Sri Rama's Darling! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 6: RESCUE FROM TROUBLE, GLORY ACROSS FOUR AGES &amp; RAMA'S FAVORITE DARLING: Chaupai 30 - Gentle Bodyguard to Saints, Nightmare to Bullies, &amp; Sri Rama's Darling! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-038</guid>
+      <pubDate>Sun, 27 Dec 2026 08:38:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/f7483c747988__038_CHAUPAI_30_Gentle_Bodyguard_to_Saints_Nightmare_to_Bullies_S.mp3" length="5238901" type="audio/mpeg" />
+      <itunes:duration>256</itunes:duration>
+      <itunes:episode>38</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 31 - Mother Sita's Blank Check: All 8 Superpowers &amp; All 9 Cosmic Treasures!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 7: THE EIGHT SUPERPOWERS, NINE COSMIC TREASURES &amp; THE ELIXIR OF RAMA: Chaupai 31 - Mother Sita's Blank Check: All 8 Superpowers &amp; All 9 Cosmic Treasures! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 7: THE EIGHT SUPERPOWERS, NINE COSMIC TREASURES &amp; THE ELIXIR OF RAMA: Chaupai 31 - Mother Sita's Blank Check: All 8 Superpowers &amp; All 9 Cosmic Treasures! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-039</guid>
+      <pubDate>Sun, 27 Dec 2026 08:39:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/001f4078ede1__039_CHAUPAI_31_Mother_Sita_s_Blank_Check_All_8_Superpowers_All_9.mp3" length="8243766" type="audio/mpeg" />
+      <itunes:duration>406</itunes:duration>
+      <itunes:episode>39</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 32 - The Secret Anti-Aging Elixir Kept in Hanuman's Pocket!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 7: THE EIGHT SUPERPOWERS, NINE COSMIC TREASURES &amp; THE ELIXIR OF RAMA: Chaupai 32 - The Secret Anti-Aging Elixir Kept in Hanuman's Pocket! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 7: THE EIGHT SUPERPOWERS, NINE COSMIC TREASURES &amp; THE ELIXIR OF RAMA: Chaupai 32 - The Secret Anti-Aging Elixir Kept in Hanuman's Pocket! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-040</guid>
+      <pubDate>Sun, 27 Dec 2026 08:40:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/937b07f02040__040_CHAUPAI_32_The_Secret_Anti_Aging_Elixir_Kept_in_Hanuman_s_Po.mp3" length="7037518" type="audio/mpeg" />
+      <itunes:duration>346</itunes:duration>
+      <itunes:episode>40</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 33 - Erasing Lifetimes of Baggage in One Song!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 7: THE EIGHT SUPERPOWERS, NINE COSMIC TREASURES &amp; THE ELIXIR OF RAMA: Chaupai 33 - Erasing Lifetimes of Baggage in One Song! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 7: THE EIGHT SUPERPOWERS, NINE COSMIC TREASURES &amp; THE ELIXIR OF RAMA: Chaupai 33 - Erasing Lifetimes of Baggage in One Song! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-041</guid>
+      <pubDate>Sun, 27 Dec 2026 08:41:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/c9887703265a__041_CHAUPAI_33_Erasing_Lifetimes_of_Baggage_in_One_Song.mp3" length="4887267" type="audio/mpeg" />
+      <itunes:duration>239</itunes:duration>
+      <itunes:episode>41</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 34 - Ultimate Destination: Rama's Abode (Or VIP Return Ticket as a Saint!)</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 7: THE EIGHT SUPERPOWERS, NINE COSMIC TREASURES &amp; THE ELIXIR OF RAMA: Chaupai 34 - Ultimate Destination: Rama's Abode (Or VIP Return Ticket as a Saint!) (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 7: THE EIGHT SUPERPOWERS, NINE COSMIC TREASURES &amp; THE ELIXIR OF RAMA: Chaupai 34 - Ultimate Destination: Rama's Abode (Or VIP Return Ticket as a Saint!) (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-042</guid>
+      <pubDate>Sun, 27 Dec 2026 08:42:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/0f89aca97f69__042_CHAUPAI_34_Ultimate_Destination_Rama_s_Abode_Or_VIP_Return_T.mp3" length="5297963" type="audio/mpeg" />
+      <itunes:duration>259</itunes:duration>
+      <itunes:episode>42</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 35 - One-Stop Devotion Without Confusion!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 7: THE EIGHT SUPERPOWERS, NINE COSMIC TREASURES &amp; THE ELIXIR OF RAMA: Chaupai 35 - One-Stop Devotion Without Confusion! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 7: THE EIGHT SUPERPOWERS, NINE COSMIC TREASURES &amp; THE ELIXIR OF RAMA: Chaupai 35 - One-Stop Devotion Without Confusion! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-043</guid>
+      <pubDate>Sun, 27 Dec 2026 08:43:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/ebd26db3dab9__043_CHAUPAI_35_One_Stop_Devotion_Without_Confusion.mp3" length="7075771" type="audio/mpeg" />
+      <itunes:duration>348</itunes:duration>
+      <itunes:episode>43</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 36 - Slicing Crisis Clean in Half!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Chaupai 36 - Slicing Crisis Clean in Half! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Chaupai 36 - Slicing Crisis Clean in Half! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-044</guid>
+      <pubDate>Sun, 27 Dec 2026 08:44:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/541c637acad0__044_CHAUPAI_36_Slicing_Crisis_Clean_in_Half.mp3" length="4782520" type="audio/mpeg" />
+      <itunes:duration>234</itunes:duration>
+      <itunes:episode>44</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 37 - Three Cheers &amp; A Promotion to Personal Guru!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Chaupai 37 - Three Cheers &amp; A Promotion to Personal Guru! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Chaupai 37 - Three Cheers &amp; A Promotion to Personal Guru! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-045</guid>
+      <pubDate>Sun, 27 Dec 2026 08:45:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/d627f45e33be__045_CHAUPAI_37_Three_Cheers_A_Promotion_to_Personal_Guru.mp3" length="9266857" type="audio/mpeg" />
+      <itunes:duration>457</itunes:duration>
+      <itunes:episode>45</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 38 - Breaking Every Chain &amp; Prison Bar (Phala-Sruti Part 1)!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Chaupai 38 - Breaking Every Chain &amp; Prison Bar (Phala-Sruti Part 1)! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Chaupai 38 - Breaking Every Chain &amp; Prison Bar (Phala-Sruti Part 1)! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-046</guid>
+      <pubDate>Sun, 27 Dec 2026 08:46:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/c77fe33c44e4__046_CHAUPAI_38_Breaking_Every_Chain_Prison_Bar_Phala_Sruti_Part.mp3" length="6266300" type="audio/mpeg" />
+      <itunes:duration>308</itunes:duration>
+      <itunes:episode>46</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 39 - Co-Signed &amp; Notarized Personally by Lord Shiva!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Chaupai 39 - Co-Signed &amp; Notarized Personally by Lord Shiva! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Chaupai 39 - Co-Signed &amp; Notarized Personally by Lord Shiva! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-047</guid>
+      <pubDate>Sun, 27 Dec 2026 08:47:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/669821cec981__047_CHAUPAI_39_Co_Signed_Notarized_Personally_by_Lord_Shiva.mp3" length="5991858" type="audio/mpeg" />
+      <itunes:duration>294</itunes:duration>
+      <itunes:episode>47</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Chaupai 40 - Pitch Your Permanent Tent Inside My Heart!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Chaupai 40 - Pitch Your Permanent Tent Inside My Heart! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Chaupai 40 - Pitch Your Permanent Tent Inside My Heart! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-048</guid>
+      <pubDate>Sun, 27 Dec 2026 08:48:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/b0a77cf5bd97__048_CHAUPAI_40_Pitch_Your_Permanent_Tent_Inside_My_Heart.mp3" length="6677967" type="audio/mpeg" />
+      <itunes:duration>328</itunes:duration>
+      <itunes:episode>48</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Closing Doha - The Final Family Portrait Inside Your Heart!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Closing Doha - The Final Family Portrait Inside Your Heart! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — PART 8: THE GRAND CRESCENDO, SHIVA'S WITNESS SEAL &amp; THE HEART'S CAMPFIRE: Closing Doha - The Final Family Portrait Inside Your Heart! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-049</guid>
+      <pubDate>Sun, 27 Dec 2026 08:49:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/bddf5bd6fcde__049_CLOSING_DOHA_The_Final_Family_Portrait_Inside_Your_Heart.mp3" length="6469740" type="audio/mpeg" />
+      <itunes:duration>318</itunes:duration>
+      <itunes:episode>49</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Key 1: Why Do We Worship Hanuman Especially on Tuesdays (Mangalavara) and Saturdays (Sanivara)?</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 1: Why Do We Worship Hanuman Especially on Tuesdays (Mangalavara) and Saturdays (Sanivara)? (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 1: Why Do We Worship Hanuman Especially on Tuesdays (Mangalavara) and Saturdays (Sanivara)? (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-050</guid>
+      <pubDate>Sun, 27 Dec 2026 08:50:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/8464ef583b39__050_GOLDEN_KEY_1_Why_Do_We_Worship_Hanuman_Especially_on_Tuesday.mp3" length="1851177" type="audio/mpeg" />
+      <itunes:duration>87</itunes:duration>
+      <itunes:episode>50</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Key 2: Why Is Hanuman Covered in Bright Orange Sindoor?</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 2: Why Is Hanuman Covered in Bright Orange Sindoor? (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 2: Why Is Hanuman Covered in Bright Orange Sindoor? (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-051</guid>
+      <pubDate>Sun, 27 Dec 2026 08:51:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/90fc748d8504__051_GOLDEN_KEY_2_Why_Is_Hanuman_Covered_in_Bright_Orange_Sindoor.mp3" length="2433776" type="audio/mpeg" />
+      <itunes:duration>116</itunes:duration>
+      <itunes:episode>51</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Key 3: Why Do South Indian Temples Offer Hanuman a Garland of Crispy Vadas (Vada Mala) and Betel Leaves (Vetrilai / Paan Mala)?</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 3: Why Do South Indian Temples Offer Hanuman a Garland of Crispy Vadas (Vada Mala) and Betel Leaves (Vetrilai / Paan Mala)? (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 3: Why Do South Indian Temples Offer Hanuman a Garland of Crispy Vadas (Vada Mala) and Betel Leaves (Vetrilai / Paan Mala)? (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-052</guid>
+      <pubDate>Sun, 27 Dec 2026 08:52:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/8252d1ff5a0a__052_GOLDEN_KEY_3_Why_Do_South_Indian_Temples_Offer_Hanuman_a_Gar.mp3" length="2187805" type="audio/mpeg" />
+      <itunes:duration>104</itunes:duration>
+      <itunes:episode>52</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Key 4: Why Are Traditional Indian Gyms (Akharas) Always Guarded by a Shrine of Lord Hanuman?</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 4: Why Are Traditional Indian Gyms (Akharas) Always Guarded by a Shrine of Lord Hanuman? (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 4: Why Are Traditional Indian Gyms (Akharas) Always Guarded by a Shrine of Lord Hanuman? (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-053</guid>
+      <pubDate>Sun, 27 Dec 2026 08:53:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/047abc98f828__053_GOLDEN_KEY_4_Why_Are_Traditional_Indian_Gyms_Akharas_Always.mp3" length="1158211" type="audio/mpeg" />
+      <itunes:duration>52</itunes:duration>
+      <itunes:episode>53</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Key 5: Why Do Some Families Place Tilaka Starting from Hanuman's Left Foot or Tail?</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 5: Why Do Some Families Place Tilaka Starting from Hanuman's Left Foot or Tail? (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 5: Why Do Some Families Place Tilaka Starting from Hanuman's Left Foot or Tail? (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-054</guid>
+      <pubDate>Sun, 27 Dec 2026 08:54:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/29f11fd1d459__054_GOLDEN_KEY_5_Why_Do_Some_Families_Place_Tilaka_Starting_from.mp3" length="1059401" type="audio/mpeg" />
+      <itunes:duration>47</itunes:duration>
+      <itunes:episode>54</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Key 6: The Global Trail of Hanuman Bhakti - From Samarth Ramdas, Swami Vivekananda &amp; Mahatma Gandhi to Neem Karoli Baba, Steve Jobs, Mark Zuckerberg &amp; President Barack Obama's Pocket Hanuman!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 6: The Global Trail of Hanuman Bhakti - From Samarth Ramdas, Swami Vivekananda &amp; Mahatma Gandhi to Neem Karoli Baba, Steve Jobs, Mark Zuckerberg &amp; President Barack Obama's Pocket Hanuman! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 6: The Global Trail of Hanuman Bhakti - From Samarth Ramdas, Swami Vivekananda &amp; Mahatma Gandhi to Neem Karoli Baba, Steve Jobs, Mark Zuckerberg &amp; President Barack Obama's Pocket Hanuman! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-055</guid>
+      <pubDate>Sun, 27 Dec 2026 08:55:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/63600fff8cbc__055_GOLDEN_KEY_6_The_Global_Trail_of_Hanuman_Bhakti_From_Samarth.mp3" length="13849495" type="audio/mpeg" />
+      <itunes:duration>686</itunes:duration>
+      <itunes:episode>55</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Key 7: The Eight Immortals (Ashta Chiranjivis) - Why Hanuman Never Left Earth!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 7: The Eight Immortals (Ashta Chiranjivis) - Why Hanuman Never Left Earth! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 7: The Eight Immortals (Ashta Chiranjivis) - Why Hanuman Never Left Earth! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-056</guid>
+      <pubDate>Sun, 27 Dec 2026 08:56:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/863678a8d984__056_GOLDEN_KEY_7_The_Eight_Immortals_Ashta_Chiranjivis_Why_Hanum.mp3" length="4289584" type="audio/mpeg" />
+      <itunes:duration>209</itunes:duration>
+      <itunes:episode>56</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Key 8: How Hanuman Rescued Shani Dev (Lord Saturn) in Lanka - The Full Puranic Story Behind Saturday Worship &amp; Oil Offerings!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 8: How Hanuman Rescued Shani Dev (Lord Saturn) in Lanka - The Full Puranic Story Behind Saturday Worship &amp; Oil Offerings! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 8: How Hanuman Rescued Shani Dev (Lord Saturn) in Lanka - The Full Puranic Story Behind Saturday Worship &amp; Oil Offerings! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-057</guid>
+      <pubDate>Sun, 27 Dec 2026 08:57:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/ad69733fdbb8__057_GOLDEN_KEY_8_How_Hanuman_Rescued_Shani_Dev_Lord_Saturn_in_La.mp3" length="3331300" type="audio/mpeg" />
+      <itunes:duration>161</itunes:duration>
+      <itunes:episode>57</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Key 9: Panchamukhi Hanuman - The Secret of the Five Faces!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 9: Panchamukhi Hanuman - The Secret of the Five Faces! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 9: Panchamukhi Hanuman - The Secret of the Five Faces! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-058</guid>
+      <pubDate>Sun, 27 Dec 2026 08:58:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/714d5c4e655c__058_GOLDEN_KEY_9_Panchamukhi_Hanuman_The_Secret_of_the_Five_Face.mp3" length="5169904" type="audio/mpeg" />
+      <itunes:duration>253</itunes:duration>
+      <itunes:episode>58</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Key 10: The Bajrangbali Riddle &amp; "Stump-the-Grown-Ups" Game Zone!</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 10: The Bajrangbali Riddle &amp; "Stump-the-Grown-Ups" Game Zone! (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — APPENDIX A: TEN GOLDEN KEYS TO HANUMAN'S WORLD: Key 10: The Bajrangbali Riddle &amp; "Stump-the-Grown-Ups" Game Zone! (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-059</guid>
+      <pubDate>Sun, 27 Dec 2026 08:59:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/307546c8177d__059_GOLDEN_KEY_10_The_Bajrangbali_Riddle_Stump_the_Grown_Ups_Gam.mp3" length="17744481" type="audio/mpeg" />
+      <itunes:duration>881</itunes:duration>
+      <itunes:episode>59</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>Appendix B: Complete 43-Verse Hanuman Chalisa Chant</title>
+      <description>Uninterrupted 43-verse Hanuman Chalisa recitation from Hanuman Chalisa: Storyteller Edition (English) by Subbu Kandikattu.</description>
+      <itunes:summary>Uninterrupted 43-verse Hanuman Chalisa recitation from Hanuman Chalisa: Storyteller Edition (English) by Subbu Kandikattu.</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-060</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/46dc82649f3d__060_ALL_43_VERSES_Full_Hanuman_Chalisa.mp3" length="9361924" type="audio/mpeg" />
+      <itunes:duration>463</itunes:duration>
+      <itunes:episode>60</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+    <item>
+      <title>About the Author</title>
+      <description>Hanuman Chalisa: Storyteller Edition (English) — ABOUT THE AUTHOR: About the Author (by Subbu Kandikattu).</description>
+      <itunes:summary>Hanuman Chalisa: Storyteller Edition (English) — ABOUT THE AUTHOR: About the Author (by Subbu Kandikattu).</itunes:summary>
+      <guid isPermaLink="false">subbucds-hanuman-chalisa-en-track-061</guid>
+      <pubDate>Sun, 27 Dec 2026 09:01:00 GMT</pubDate>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/71ecc41095cb__061_CLOSING_About_the_Author.mp3" length="2270514" type="audio/mpeg" />
+      <itunes:duration>108</itunes:duration>
+      <itunes:episode>61</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Subbu Kandikattu</itunes:author>
+      <itunes:image href="https://subbucds.github.io/storyteller-podcasts/hanuman-chalisa-en/cover.jpg" />
+    </item>
+  </channel>
+</rss>

@@ -17,7 +17,7 @@
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Mon, 28 Dec 2026 07:44:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:13:24 GMT</lastBuildDate>
     <itunes:owner>
       <itunes:name>Subbu Kandikattu</itunes:name>
       <itunes:email>subbuapple@ispindia.net</itunes:email>
@@ -89,8 +89,8 @@
       <itunes:summary>Hanuman Chalisa (Telugu) - హనుమాన్ చాలీసా: కథామాలిక సంచిక — FRONT MATTER: INTRODUCTION: Introduction to Goswami Tulsidas (by Subrahmanyam Kandikattu - సుబ్రహ్మణ్యం కందికట్టు).</itunes:summary>
       <guid isPermaLink="false">subbucds-hanuman-chalisa-te-track-005</guid>
       <pubDate>Sun, 27 Dec 2026 08:05:00 GMT</pubDate>
-      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-te/b88930d52fe1__005_INTRODUCTION_Introduction_to_Goswami_Tulsidas.mp3" length="48441701" type="audio/mpeg" />
-      <itunes:duration>2415</itunes:duration>
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-te/3db9db7b158f__005_INTRODUCTION_Introduction_to_Goswami_Tulsidas.mp3" length="48387312" type="audio/mpeg" />
+      <itunes:duration>2412</itunes:duration>
       <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -350,7 +350,7 @@
       <guid isPermaLink="false">subbucds-hanuman-chalisa-te-track-025</guid>
       <pubDate>Sun, 27 Dec 2026 08:25:00 GMT</pubDate>
       <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-te/45eb726c3de9__025_CHAUPAI_18_Chaupai_18.mp3" length="9106936" type="audio/mpeg" />
-      <itunes:duration>450</itunes:duration>
+      <itunes:duration>451</itunes:duration>
       <itunes:episode>25</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -467,7 +467,7 @@
       <guid isPermaLink="false">subbucds-hanuman-chalisa-te-track-034</guid>
       <pubDate>Sun, 27 Dec 2026 08:34:00 GMT</pubDate>
       <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-te/229cb11414e9__034_CHAUPAI_27_Chaupai_27.mp3" length="6304754" type="audio/mpeg" />
-      <itunes:duration>310</itunes:duration>
+      <itunes:duration>311</itunes:duration>
       <itunes:episode>34</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -649,7 +649,7 @@
       <guid isPermaLink="false">subbucds-hanuman-chalisa-te-track-048</guid>
       <pubDate>Sun, 27 Dec 2026 08:48:00 GMT</pubDate>
       <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-te/0492f8eb4d63__048_CLOSING_DOHA_Closing_Doha.mp3" length="7286142" type="audio/mpeg" />
-      <itunes:duration>359</itunes:duration>
+      <itunes:duration>360</itunes:duration>
       <itunes:episode>48</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

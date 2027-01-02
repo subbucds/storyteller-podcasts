@@ -17,7 +17,7 @@
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Sat, 02 Jan 2027 09:17:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:21:38 GMT</lastBuildDate>
     <itunes:owner>
       <itunes:name>Subbu Kandikattu</itunes:name>
       <itunes:email>suspotify01@gigs.iamsubbu.com</itunes:email>
@@ -861,9 +861,9 @@
       <title>Episode 60: Complete Uninterrupted 43-Stanza Devotional Chant</title>
       <description>Episode 60 of The Hanuman Storyteller Podcast with Subbu Kandikattu, hosted by Subbu Kandikattu — Complete Uninterrupted 43-Stanza Devotional Chant. Original family storytelling, Ramayana and Puranic lore, curious Q&amp;A banter, modern science connections, and practical daily takeaways.</description>
       <itunes:summary>Episode 60 of The Hanuman Storyteller Podcast with Subbu Kandikattu, hosted by Subbu Kandikattu — Complete Uninterrupted 43-Stanza Devotional Chant. Original family storytelling, Ramayana and Puranic lore, curious Q&amp;A banter, modern science connections, and practical daily takeaways.</itunes:summary>
-      <guid isPermaLink="false">subbucds-hanuman-storyteller-pod-s1-2b5c4beaf35a-ep060</guid>
+      <guid isPermaLink="false">subbucds-hanuman-storyteller-pod-s1-046d74bc7f7a-ep060</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
-      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/2b5c4beaf35a__Episode_60_Complete_Uninterrupted_43_Stanza_Devotiona.mp3" length="7011572" type="audio/mpeg" />
+      <enclosure url="https://github.com/subbucds/storyteller-podcasts/releases/download/podcast-hanuman-chalisa-en/046d74bc7f7a__Episode_60_Complete_Uninterrupted_43_Stanza_Devotiona.mp3" length="6887627" type="audio/mpeg" />
       <itunes:duration>340</itunes:duration>
       <itunes:season>1</itunes:season>
       <itunes:episode>60</itunes:episode>
